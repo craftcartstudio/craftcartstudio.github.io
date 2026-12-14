@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CraftCart Measure for WooCommerce — Length, Area &amp; Box Rounding</title>
+  <meta name="description" content="US/EU decimal-safe measurement pricing (12.5 &amp; 12,5), box coverage ceiling rounding, and native WooCommerce HPOS + Cart/Checkout Blocks compatibility." />
+  <link rel="icon" type="image/png" href="../assets/img/icon-256x256.png" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <header class="cc-header">
+    <div class="cc-container cc-nav">
+      <a class="cc-brand" href="../">
+        <img src="../assets/img/icon-256x256.png" alt="CraftCart Studio Icon" />
+        <span>CraftCart Studio</span>
+      </a>
+      <nav class="cc-nav-links" aria-label="Main Navigation">
+        <a href="../">Home</a>
+        <a class="is-active" href="./">CraftCart Measure</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cc-hero">
+      <div class="cc-container cc-hero-grid">
+        <div>
+          <span class="cc-pill">App #1 · Part of CraftCart Studio Suite</span>
+          <h1>CraftCart Measure for WooCommerce</h1>
+          <p>Sell flooring, tiles, fabric, fencing, and cables by length or area — with US/EU decimal safety, automatic box coverage ceiling rounding, and server-verified pricing.</p>
+          <div class="cc-btn-row">
+            <a class="cc-btn cc-btn-primary" href="#compare">Free vs. Pro Roadmap</a>
+            <a class="cc-btn cc-btn-outline" href="#faq">Read FAQ</a>
+          </div>
+        </div>
+        <div class="cc-hero-media">
+          <img src="../assets/img/banner-1544x500.png" alt="CraftCart Measure for WooCommerce Banner" />
+        </div>
+      </div>
+    </section>
+
+    <section class="cc-section">
+      <div class="cc-container">
+        <h2 class="cc-section-title">Why Merchants Switch to CraftCart Measure</h2>
+        <p class="cc-section-sub">Engineered to eliminate European comma decimal glitches, wrong box inventory deductions, and legacy $149/yr bloat.</p>
+        <div class="cc-grid-2">
+          <div class="cc-card">
+            <h3>1. US &amp; EU Decimal-Safe Parser</h3>
+            <p>Shoppers typing European commas (<code>4,2</code> × <code>2,5</code>) or grouped formats (<code>1.250,50</code> / <code>1,250.50</code>) get exact server-side parsing with zero silent truncation.</p>
+          </div>
+          <div class="cc-card">
+            <h3>2. Epsilon-Safe Box Coverage Rounding</h3>
+            <p>Set coverage per box (e.g., <code>1.44 m2</code>). Needed area rounds up cleanly (<code>10.50 / 1.44 = 8 boxes</code>), floating-point exact ratios (<code>3.0 / 1.5 = 2</code>) never jump up, and cumulative cart stock is strictly enforced.</p>
+          </div>
+          <div class="cc-card">
+            <h3>3. 100% Server-Side Price Verification</h3>
+            <p>Browser previews run cleanly in vanilla JS without <code>innerHTML</code> injection, while cart &amp; checkout totals are always recalculated idempotently on the server from WooCommerce DB prices.</p>
+          </div>
+          <div class="cc-card">
+            <h3>4. Native HPOS &amp; Cart/Checkout Blocks</h3>
+            <p>Declares <code>custom_order_tables</code> and <code>cart_checkout_blocks</code> compatibility, disables one-click archive AJAX for measured items, and persists dimensions via WooCommerce CRUD item metadata.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cc-section cc-section-alt">
+      <div class="cc-container">
+        <h2 class="cc-section-title">Product Screenshots (v1.0.2 Free)</h2>
+        <p class="cc-section-sub">Tested on WordPress 7.2 + WooCommerce 11.3.2 (HPOS enabled) and PHP 7.4 / 8.3.</p>
+        <div class="cc-grid-3">
+          <figure class="cc-shot">
+            <img src="../assets/img/screenshot-1-product-calculator.png" alt="Storefront Calculator" />
+            <figcaption>1. Live US/EU decimal product calculator &amp; automatic box rounding.</figcaption>
+          </figure>
+          <figure class="cc-shot">
+            <img src="../assets/img/screenshot-2-cart-order-breakdown.png" alt="Cart and Order Metadata" />
+            <figcaption>2. Cart, Checkout Blocks, and HPOS Order metadata persistence.</figcaption>
+          </figure>
+          <figure class="cc-shot">
+            <img src="../assets/img/screenshot-3-admin-settings-suite.png" alt="WP Admin Settings" />
+            <figcaption>3. Clean WooCommerce settings &amp; CraftCart Suite overview (0 spam banners).</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare" class="cc-section">
+      <div class="cc-container">
+        <h2 class="cc-section-title">Free ($0) vs. Pro ($59–$69/yr)</h2>
+        <p class="cc-section-sub">Free edition includes complete 1D/2D &amp; box coverage workflows on Simple Products. Pro adds advanced scaling options via Freemius &amp; the CraftCart All-Access Suite ($129/yr).</p>
+        <div class="cc-table-wrap">
+          <table class="cc-table">
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th>Free (WordPress.org)</th>
+                <th>Pro (Freemius Roadmap)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Length (1D) &amp; Area (2D) Calculator (Simple Products)</td>
+                <td>Included</td>
+                <td>Included</td>
+              </tr>
+              <tr>
+                <td>US (<code>.</code>) &amp; EU (<code>,</code>) Decimal-Safe Parser + Units (<code>mm, cm, m, in, ft, yd</code>)</td>
+                <td>Included</td>
+                <td>Included</td>
+              </tr>
+              <tr>
+                <td>Box Coverage Ceiling Rounding &amp; Cumulative Stock Validation</td>
+                <td>Included</td>
+                <td>Included</td>
+              </tr>
+              <tr>
+                <td>Native HPOS &amp; Cart/Checkout Blocks + Zero Telemetry</td>
+                <td>Included</td>
+                <td>Included</td>
+              </tr>
+              <tr>
+                <td>Variable Products &amp; Per-Variation Coverage</td>
+                <td>—</td>
+                <td>Included</td>
+              </tr>
+              <tr>
+                <td>Overage Waste Allowance Checkbox (<code>+5% / +10%</code>)</td>
+                <td>—</td>
+                <td>Included</td>
+              </tr>
+              <tr>
+                <td>Tiered Area Pricing &amp; 3D Volume Calculator</td>
+                <td>—</td>
+                <td>Included</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="cc-section cc-section-alt">
+      <div class="cc-container">
+        <h2 class="cc-section-title">Frequently Asked Questions</h2>
+        <div class="cc-grid-2">
+          <div class="cc-card">
+            <h3>Does it work with European comma decimals like 4,2?</h3>
+            <p>Yes. Single commas (<code>4,2</code>) and thousand-grouped formats (<code>1.250,50</code> / <code>1,250.50</code>) are parsed cleanly before box rounding and stock checks.</p>
+          </div>
+          <div class="cc-card">
+            <h3>Does it slow down my store or add admin ads?</h3>
+            <p>No. Scripts and styles load only on single product pages with Measurement active, and zero global admin upsell notices are injected anywhere in WordPress.</p>
+          </div>
+          <div class="cc-card">
+            <h3>Can shoppers tamper with prices via DevTools?</h3>
+            <p>No. Browser JS only updates the UX preview. The server strictly recomputes item prices from WooCommerce database prices on add-to-cart and cart recalculation.</p>
+          </div>
+          <div class="cc-card">
+            <h3>Are my standard non-measurement products affected?</h3>
+            <p>Never. Products left on <code>Disabled (Standard WooCommerce Product)</code> pass through WooCommerce cart and checkout completely untouched.</p>
+          </div>
+          <div class="cc-card">
+            <h3>Is it compatible with WooCommerce HPOS and Blocks?</h3>
+            <p>Yes. Both <code>custom_order_tables</code> and <code>cart_checkout_blocks</code> compatibility are declared and verified on WooCommerce 11.3.2.</p>
+          </div>
+          <div class="cc-card">
+            <h3>What happens when I uninstall the plugin?</h3>
+            <p><code>uninstall.php</code> removes plugin settings while keeping your historical WooCommerce orders and saved dimension metadata intact.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cc-footer">
+    <div class="cc-container cc-footer-flex">
+      <div>© 2026 CraftCart Studio · CraftCart Measure for WooCommerce (v1.0.2)</div>
+      <div>
+        <a href="../">Home</a> ·
+        <a href="./">CraftCart Measure</a> ·
+        <a href="../privacy/">Privacy Policy</a> ·
+        <a href="../support/">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
